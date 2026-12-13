@@ -245,21 +245,29 @@ series:
         model_label: "View Model"
         model_url: "https://models.karenchaudesigns.com/model/christmas-pickle-ornament-charm/"
         thumb: "/assets/images/learn/model-christmas-pickle.webp"
+        thumb_width: 600
+        thumb_height: 600
       - label: "Pt. 2: Cute Little Reinduck"
         watch_url: "https://youtube.com/shorts/Ik9mAcRnCVc"
         model_label: "View Model"
         model_url: "https://models.karenchaudesigns.com/model/cute-little-reinduck/"
         thumb: "/assets/images/learn/model-baby-ducks.webp"
+        thumb_width: 600
+        thumb_height: 600
       - label: "Pt. 3: Duck Planter & Trinket Dish"
         watch_url: "https://youtube.com/shorts/FPPwqEL52wE"
         model_label: "View Model"
         model_url: "https://models.karenchaudesigns.com/model/cute-rubber-duck-planter-trinket-dish-set/"
         thumb: "/assets/images/learn/model-duck-planter.webp"
+        thumb_width: 600
+        thumb_height: 600
       - label: "Pt. 4: MakerChips"
         watch_url: "https://youtube.com/shorts/ODT0deDvtCw"
         model_label: "View MakerChips"
         model_url: "https://models.karenchaudesigns.com/tag/?tag=makerchip"
-        thumb: "/assets/images/learn/makerchips-showcase.jpg"
+        thumb: "/assets/images/learn/makerchips-showcase.webp"
+        thumb_width: 600
+        thumb_height: 750
 
   - title: "\"From Idea to Product\" Series"
     description: "Normally I share photos of final designs, but in this series I show how my ideas turn into real products — including the trial, error, and iterations along the way."
@@ -272,3 +280,5 @@ series:
         model_label: "View Model"
         model_url: "https://models.karenchaudesigns.com/model/christmas-pickle-ornament-charm/"
         thumb: "/assets/images/learn/model-christmas-pickle.webp"
+        thumb_width: 600
+        thumb_height: 600

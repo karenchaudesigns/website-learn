@@ -113,7 +113,7 @@ redirect_from:
               <div class="episodes-grid">
                 {% for ep in s.episodes %}
                   <div class="episode-tile">
-                    <img src="{{ ep.thumb | relative_url }}" alt="{{ ep.label | escape }}" class="episode-thumb" loading="lazy" decoding="async" />
+                    <img src="{{ ep.thumb | relative_url }}" alt="{{ ep.label | escape }}" class="episode-thumb" width="{{ ep.thumb_width | default: 600 }}" height="{{ ep.thumb_height | default: 600 }}" loading="lazy" decoding="async" />
                     <div class="episode-body">
                       <div class="episode-title">{{ ep.label }}</div>
                       <div class="episode-links">
