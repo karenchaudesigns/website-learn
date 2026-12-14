@@ -1,4 +1,4 @@
-# Karen Chau Designs — Learn (`learn.karenchaudesigns.com`)
+# Karen Chau Designs -- Learn (`learn.karenchaudesigns.com`)
 
 Dedicated subdomain repository for **Karen Chau Designs** tutorials, Bambu Studio tips, Nomad Sculpt and Autodesk Fusion guides, livestream highlights, and video series, built with Jekyll for GitHub Pages.
 

@@ -54,7 +54,7 @@ videos:
     category: "streaming"
     category_label: "Streaming & Workflow"
     title: "How to Clip & Share Twitch VODs to Social Media (No Editing Software!)"
-    description: "Turn your Twitch streams into Instagram Reels, TikToks, and YouTube Shorts with zero extra apps — just open your Twitch dashboard in the browser and follow these steps."
+    description: "Turn your Twitch streams into Instagram Reels, TikToks, and YouTube Shorts with zero extra apps -- just open your Twitch dashboard in the browser and follow these steps."
     watch_url: "https://youtu.be/7MCo4ZNlbjc"
 
   - id: "vBc3MmtFpw8"
@@ -152,9 +152,9 @@ videos:
       - time: "00:00"
         title: "Intro | Google Sites and a few opening thoughts"
       - time: "01:15"
-        title: "What I recently helped build on Google Sites and why — mitch3D.com"
+        title: "What I recently helped build on Google Sites and why -- mitch3D.com"
       - time: "05:07"
-        title: "Portfolio & small business examples — karenchaudesigns.com & chicagobowlersshop.com"
+        title: "Portfolio & small business examples -- karenchaudesigns.com & chicagobowlersshop.com"
       - time: "09:54"
         title: "What you need to get started with Google Sites"
       - time: "11:27"
@@ -235,7 +235,7 @@ videos:
 
 series:
   - title: "\"I Designed & 3D Printed This\" Series"
-    description: "A video series where I share 3D printable models I've made — from ornaments and ducks to planters and MakerChips."
+    description: "A video series where I share 3D printable models I've made -- from ornaments and ducks to planters and MakerChips."
     youtube_id: "MRL1SbrVl0s"
     playlist_label: "Go to Playlist on YouTube"
     playlist_url: "https://www.youtube.com/playlist?list=PLukROb5Ks073PqUPxFSTsHmV0LJALMWfJ"
@@ -270,7 +270,7 @@ series:
         thumb_height: 750
 
   - title: "\"From Idea to Product\" Series"
-    description: "Normally I share photos of final designs, but in this series I show how my ideas turn into real products — including the trial, error, and iterations along the way."
+    description: "Normally I share photos of final designs, but in this series I show how my ideas turn into real products -- including the trial, error, and iterations along the way."
     youtube_id: "DZBwueO5if4"
     playlist_label: "Go to Playlist on YouTube"
     playlist_url: "https://www.youtube.com/playlist?list=PLukROb5Ks072U1rF3VWlFuewjgLleku25"
